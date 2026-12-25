@@ -1,0 +1,22 @@
+{
+  "name": "dsh-fixed-web-token",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Pin the DSH Web connection launch token to a fixed value so /?token=... stays constant across restarts.",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "README.md"
+  ],
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.1"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
